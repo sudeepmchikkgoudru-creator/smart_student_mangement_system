@@ -1,0 +1,28 @@
+[
+    {
+        "student_id": 88,
+        "name": "sharmila",
+        "email": "sharmi@gmail.com",
+        "phone": "8317610792",
+        "age": 20,
+        "marks": {
+            "sql": 50.0
+        },
+        "average": 50.0,
+        "grade": "D",
+        "created_at": "2026-04-09 09:51:26"
+    },
+    {
+        "student_id": 90,
+        "name": "abhi",
+        "email": "abhi@gmail.com",
+        "phone": "9989485025",
+        "age": 21,
+        "marks": {
+            "java": 89.0
+        },
+        "average": 89.0,
+        "grade": "A",
+        "created_at": "2026-04-10 10:50:07"
+    }
+]
